@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="372" viewBox="0 0 520 372">
+  <title>页边批注与方案对照的两张排版手稿</title>
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternTransform="rotate(35)" patternUnits="userSpaceOnUse">
+      <path d="M0 0V4" stroke="#25483f" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#9f3521"/>
+    </pattern>
+    <path id="cross" d="M-8 0H8M0 -8V8" stroke="#5a685f"/>
+    <path id="col" d="M0 0h62M0 8h53M0 16h59M0 24h37"/>
+  </defs>
+  <use href="#cross" x="37" y="39"/><use href="#cross" x="484" y="331"/>
+  <circle cx="223" cy="116" r="102" fill="#d35936"/>
+  <circle cx="227" cy="114" r="102" fill="url(#dot)"/>
+  <path d="M41 216H442V324H41Z" fill="url(#hatch)"/>
+  <g transform="translate(40 76) rotate(-10)" stroke="#18362d" stroke-linecap="square">
+    <path d="M8 7h204v253H8Z" fill="#25483f"/>
+    <path d="M0 0h204v253H0Z" fill="#fffdf3" stroke-width="1.65"/>
+    <path d="M19 49H185M128 63v165"/>
+    <text x="18" y="36" fill="#19382f" stroke="none" font-family="Baskerville,serif" font-style="italic" font-size="27">A1</text>
+    <path d="M165 22h20m-11 6h11" stroke-width="2"/>
+    <path d="M19 75h83" stroke-width="7"/>
+    <path d="M20 96h95M20 105h84M20 114h89M20 123h52M20 145h95M20 154h85M20 163h90M20 172h93M20 181h45M20 203h95M20 212h92M20 221h74" stroke-width="2.6"/>
+    <g stroke="#c04a2a">
+      <path d="M48 118C69 118 82 117 104 118" stroke-width="2.2"/>
+      <path d="M94 113Q117 111 138 91" fill="none" stroke-width="1.2"/>
+      <path d="M140 90h44m-44 7h37m-37 7h41m-41 7h30M140 159h44m-44 7h39m-39 7h30" stroke-width="2.2"/>
+      <circle cx="111" cy="163" r="7.5" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(246 25) rotate(9)" stroke="#18362d">
+    <path d="M8 7h217v260H8Z" fill="#18362d"/>
+    <path d="M0 0h217v260H0Z" fill="#fffdf3" stroke-width="1.65"/>
+    <path d="M22 50H195"/>
+    <text x="21" y="37" fill="#19382f" stroke="none" font-family="Baskerville,serif" font-style="italic" font-size="27">B3</text>
+    <path d="M174 22h21m-11 6h11" stroke-width="2"/>
+    <path d="M22 67h173v23H22Z" stroke="none" fill="#c9d6c8"/>
+    <path d="M22 153h173v23H22Z" stroke="none" fill="#c9d6c8"/>
+    <path d="M30 78h54M30 164h68" stroke-width="5.5"/>
+    <path d="M108 90v55m0 31v55M22 145h173M22 231h173" stroke="#6d7f72"/>
+    <g stroke-width="2.4">
+      <use href="#col" x="30" y="103"/><use href="#col" x="121" y="103"/>
+      <use href="#col" x="30" y="190"/><use href="#col" x="121" y="190"/>
+    </g>
+    <path d="M113 91q6 7 13 -4m-9 114q41 -8 74 -3M72 190q-50 13 -50 -4t69 -6q15 4 -4 9" fill="none" stroke="#c04a2a" stroke-width="1.85"/>
+  </g>
+  <g transform="translate(272 349) rotate(-28)" stroke="#18362d" stroke-width="1.2">
+    <path d="M6 6L42 -3h219v18H42Z" fill="#18362d"/>
+    <path d="M0 0L37 -9L41 9Z" fill="#f1dab2"/>
+    <path d="M0 0L12 -3L13 3Z" fill="#18362d"/>
+    <path d="M37 -9H254V9H37L41 4L37 -2L40 -5Z" fill="#d7542e"/>
+    <path d="M40 -5H254M41 4H254M243 -9v18"/>
+    <path d="M39 6H254" stroke="#8d301e" stroke-width="2.4"/>
+  </g>
+</svg>
