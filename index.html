@@ -3,36 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="设计范式、阅读笔记与方法手记。">
+<meta name="description" content="阅读笔记 · 方法手记 · 设计范式">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
 <title>Double 手记</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body id="top" class="front-page">
+<body id="top" class="front-page edition">
 <a href="#main" class="skip">跳到正文</a>
-<header class="masthead"><h1 class="wordmark"><span lang="en">Double</span> 手记</h1><nav aria-label="栏目"><a href="design.html">设计范式</a><a href="reading.html">阅读笔记</a></nav></header>
+<header class="masthead"><h1 class="wordmark"><span lang="en">Double</span><b>手记</b></h1><nav aria-label="文章分类"><a href="#ai">阅读笔记</a><a href="#project">方法手记</a><a href="#design">设计范式</a></nav></header>
 <main id="main">
-<a class="feature" href="design.html">
-  <div>
-    <span class="label">设计范式</span>
-    <h2>网页怎么排，<br>先看读者要做什么</h2>
-    <p>同一份材料，有人要顺着读懂来龙去脉，有人要在会上选一个方案。两种页面的差别，不在配色，而在读者看完要做什么。</p>
+<a class="feature" href="reading.html">
+  <div class="feature-copy">
+    <span class="label">本期选读</span>
+    <h2>读 Peter Steinberger：<wbr>想清楚了，再交给 AI 做</h2>
+    <p>Peter 想让 AI 有话直说，却特意反对为了简短省掉理由。把 SOUL 和 AGENTS 放在一起读，会发现真正值得学的是：给判断，把判断的依据说清楚。</p>
     <span class="more">阅读全文 <span aria-hidden="true">→</span></span>
   </div>
-  <img src="assets/layout.svg" width="520" height="372" alt="" />
+  <img src="assets/folio.svg" width="900" height="560" alt="">
 </a>
-<a class="entry" href="reading.html">
-  <span class="label">阅读笔记</span>
-  <div><h2>读 Peter Steinberger：想清楚了，再交给 AI 做</h2><p>说话直接一点，做事分工清楚一点。这两条看着简单，真拿一个博客草稿来试，才发现它们说的是同一件事：先知道自己想要什么。</p></div>
-  <span class="arrow" aria-hidden="true">→</span>
-</a>
-<a class="entry" href="method.html">
-  <span class="label">方法手记</span>
-  <div><h2>先定义验收，再让 AI 开工</h2><p>一个按订单号找图纸的工具，三秒钟就找到了图。难题是：图号对了，图纸却可能是错的。</p></div>
-  <span class="arrow" aria-hidden="true">→</span>
-</a></main>
-<footer><span>Double 手记</span><a href="#top">回到页首&nbsp; ↑</a></footer>
+<header class="shelf-head" id="archive"><h2>文章索引</h2><span>05 篇</span></header>
+<section class="collection" id="ai">
+<header><span class="collection-no" aria-hidden="true">01</span><h2>阅读笔记</h2></header>
+<ul>
+<li><a class="entry" href="reading.html">
+    <div class="entry-copy"><h3 class="entry-title">读 Peter Steinberger：想清楚了，再交给 AI 做</h3><p class="entry-summary">Peter 想让 AI 有话直说，却特意反对为了简短省掉理由。把 SOUL 和 AGENTS 放在一起读，会发现真正值得学的是：给判断，把判断的依据说清楚。</p></div>
+    <span class="entry-arrow" aria-hidden="true">→</span>
+  </a></li>
+<li><a class="entry" href="handoff.html">
+    <div class="entry-copy"><h3 class="entry-title">AI 把检查全跑绿了，为什么还要验收？</h3><p class="entry-summary">为压缩包体，把源码里的名字缩成单字母；金额经过百分比函数，超过 100 就被截。Peter 的两个案例说清了：该怎么派活，什么样的检查才有可能发现你真的做错了。</p></div>
+    <span class="entry-arrow" aria-hidden="true">→</span>
+  </a></li>
+</ul></section>
+<section class="collection" id="project">
+<header><span class="collection-no" aria-hidden="true">02</span><h2>方法手记</h2></header>
+<ul>
+<li><a class="entry" href="pilots.html">
+    <div class="entry-copy"><h3 class="entry-title">为什么试点又多验了一个月？</h3><p class="entry-summary">先问验证通过后谁做什么决定，再用一张容易找错的图，把验收口径说清楚。</p></div>
+    <span class="entry-arrow" aria-hidden="true">→</span>
+  </a></li>
+<li><a class="entry" href="method.html">
+    <div class="entry-copy"><h3 class="entry-title">先定义验收，再让 AI 开工</h3><p class="entry-summary">一个按订单号找图纸的工具，三秒钟就找到了图。难题是：图号对了，图纸却可能是错的。</p></div>
+    <span class="entry-arrow" aria-hidden="true">→</span>
+  </a></li>
+</ul></section>
+<section class="collection" id="design">
+<header><span class="collection-no" aria-hidden="true">03</span><h2>设计范式</h2></header>
+<ul>
+<li><a class="entry" href="design.html">
+    <div class="entry-copy"><h3 class="entry-title">网页怎么排，先看读者要做什么</h3><p class="entry-summary">同一份材料，有人要顺着读懂来龙去脉，有人要在会上选一个方案。两种页面的差别，不在配色，而在读者看完要做什么。</p></div>
+    <span class="entry-arrow" aria-hidden="true">→</span>
+  </a></li>
+</ul></section>
+</main>
+<footer><span>Double 手记</span><a href="#top">回到页首　↑</a></footer>
 </body>
 </html>
