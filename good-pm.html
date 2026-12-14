@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="读 Ben Horowitz 区分好坏 PM 的备忘录，用可验收的需求和一页立场备忘录划清边界">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>把“要做成什么”写到纸上，别只靠口头催进度 · Double 手记</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top" class="article-page">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><a class="wordmark" href="index.html" aria-label="Double 手记 · 首页"><span lang="en">Double</span><b>手记</b></a><nav aria-label="栏目"><a href="index.html#reading-room" aria-current="true">双语读刊</a><a href="index.html#ai">AI 协作</a><a href="index.html#project">项目实战</a><a href="index.html#design">设计与影像</a></nav></header>
+<main id="main">
+<aside class="toc" aria-label="本文目录"><details><summary>本篇目录</summary><ol><li><a href="#写清目标也把关键判断落成书面">写清目标，也把关键判断落成书面</a></li><li><a href="#一段能验收的目标加一页立场备忘录">一段能验收的目标，加一页立场备忘录</a></li></ol></details><span>本篇目录</span><ol><li><a href="#写清目标也把关键判断落成书面">写清目标，也把关键判断落成书面</a></li><li><a href="#一段能验收的目标加一页立场备忘录">一段能验收的目标，加一页立场备忘录</a></li></ol></aside>
+<article>
+  <header>
+    <span class="label">PM · 产品担当</span>
+    <h1>把“要做成什么”写到纸上，别只靠口头催进度</h1>
+  </header>
+  <div class="body"><p>迭代刚过半，后端和前端在支付超时重试机制上吵僵了。PM 走过去在白板上画了半小时状态机，开发反而更抵触；周五复盘发现两边口径仍没对齐，PM 叹气说早就口头提过风险，只是研发没听（虚构案例）。跨部门卡住时，既不该下场替开发写实现方案，也不能退回去只当传话筒。</p>
+<h2 id="写清目标也把关键判断落成书面">写清目标，也把关键判断落成书面</h2>
+<p>Ben Horowitz 早年在 Netscape 写过一份内部培训备忘录，2012 年整理发在 a16z 博客上。他在文首专门提醒，这份材料写于十五年前，未必全适合今天的产品经理。不过里面两条界线放到现在依然实用：明确目标而不是替工程定做法，遇到重要取舍要写下书面立场。</p>
+<blockquote>
+<p>Good product managers crisply define the target, the “what” (as opposed to the how) and manage the delivery of the “what.”</p>
+<p><strong>译文</strong>｜好的产品经理明确界定目标，也就是要做什么，并负责把它交付出来。</p>
+</blockquote>
+<blockquote>
+<p>Good product managers take written positions on important issues (competitive silver bullets, tough architectural choices, tough product decisions, markets to attack or yield).</p>
+<p><strong>译文</strong>｜好的产品经理会在重要议题上形成书面立场，包括应对竞品的关键打法、艰难的架构取舍、棘手的产品决策，以及要进攻还是放弃的市场。</p>
+</blockquote>
+<p><strong>原文出处</strong> <a href="https://a16z.com/good-product-manager-bad-product-manager/">Ben Horowitz · Good Product Manager/Bad Product Manager</a></p>
+<p>口头提醒过两天就各执一词，白纸黑字的判断才能拿来对齐、验证和复盘。</p>
+<h2 id="一段能验收的目标加一页立场备忘录">一段能验收的目标，加一页立场备忘录</h2>
+<p>放到前面那场付款超时的争论里，PM 不需要画状态机，而是把要达成的业务结果和验收方式写清楚：“同一笔订单，无论外部接口超时多少次，都不能重复扣款。三十秒内拿不到结果，页面提示处理中，用户可以查询进度。测试时模拟接口超时、迟到返回和用户重复提交，核对最终只有一笔扣款记录。”至于底层用消息队列、幂等键还是定时轮询，交由研发设计；如果外部通道本身限制了最大重试次数，再把那条外部约束单独写明。</p>
+<p>遇到反复拉扯的产品取舍，也把口头争论收成一页短备忘录。拿同一个付款超时的交互分歧作例：</p>
+<ul>
+<li>待决定：接口超时后，页面是否允许用户立刻再次点击付款。</li>
+<li>我的建议：先显示处理中并锁住重复提交，确认原交易失败后再开放重试。</li>
+<li>代价：部分网络抖动的用户需要多等几十秒，客服后台也得补上交易状态查询页。</li>
+<li>重新评估：上线两周后检查重复扣款记录、超时订单完成率和客服咨询量，如果超时放弃率异常升高就调整方案。</li>
+</ul>
+<p>挑一个最近两周你在群里反复解释过的分歧，照这四行写出一页书面立场发给相关负责人。判断写得够不够格，只看一条：文末有没有亮明“我建议选哪一项”以及“不选另一项要承担什么代价”。</p>
+<p>Horowitz 在文中把 PM 称作“产品 CEO”，这句口号最容易用偏。在大多数公司里，PM 既不给研发定绩效也不能开人，真拿出老板派头下命令只会把合作推远。要借的是对结果担责的态度；至于没有直属职权时怎么推人，可以接着看<a href="earned-authority.html">没有直属职权，怎么让跨部门动起来</a>。</p>
+</div>
+</article>
+<a class="next" href="set-boundaries.html"><span>下一篇 · 项目 · 范围取舍</span>
+  <strong>开工前，先定这件事值得花几周 <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer><a href="index.html">←&nbsp; 返回首页</a><a href="#top">回到页首&nbsp; ↑</a></footer>
+</body>
+</html>

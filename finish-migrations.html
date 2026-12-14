@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="借 Will Larson 的系统迁移三阶段法，先把新需求止血，再用关停清单把旧系统真正下线">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>项目卡在 85% 收不完，就按排雷、自助、亲手收尾三步走 · Double 手记</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top" class="article-page">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><a class="wordmark" href="index.html" aria-label="Double 手记 · 首页"><span lang="en">Double</span><b>手记</b></a><nav aria-label="栏目"><a href="index.html#reading-room" aria-current="true">双语读刊</a><a href="index.html#ai">AI 协作</a><a href="index.html#project">项目实战</a><a href="index.html#design">设计与影像</a></nav></header>
+<main id="main">
+<aside class="toc" aria-label="本文目录"><details><summary>本篇目录</summary><ol><li><a href="#别从最简单的开始也别指望靠工单收尾">别从最简单的开始，也别指望靠工单收尾</a></li><li><a href="#先止血再交出一张关停清单">先止血，再交出一张关停清单</a></li></ol></details><span>本篇目录</span><ol><li><a href="#别从最简单的开始也别指望靠工单收尾">别从最简单的开始，也别指望靠工单收尾</a></li><li><a href="#先止血再交出一张关停清单">先止血，再交出一张关停清单</a></li></ol></aside>
+<article>
+  <header>
+    <span class="label">项目 · 长尾收官</span>
+    <h1>项目卡在 85% 收不完，就按排雷、自助、亲手收尾三步走</h1>
+  </header>
+  <div class="body"><p>推一套新报表平台替换老系统，前两个月推进很快，十个部门里有八个已经切换（虚构案例）。按报表数量算，原来的 200 张表还剩 30 张没迁，进度停在 85%。剩下的都落在两个部门：财务的月底结账口径很特殊，海外仓一直排不出开发人手。每周在会上点名催进度，催了三个月，旧系统还是关不掉，团队不得不两头维护。</p>
+<h2 id="别从最简单的开始也别指望靠工单收尾">别从最简单的开始，也别指望靠工单收尾</h2>
+<p>Will Larson 在 Uber 参与过从 Puppet 迁向自助服务部署的大型工程，他把跨团队迁移总结成三个阶段：先排雷（Derisk），再铺自助工具（Enable），最后收尾关旧（Finish）。他点出两个常见失误：开头挑最容易迁的团队找成就感，把最硬的边界留到后面；结尾还指望靠不停派工单把最后那批硬骨头催完。</p>
+<blockquote>
+<p>The good news is that while migrations are hard, there is a pretty standard playbook that works remarkably well: Derisk, Enable, and then Finish.</p>
+<p><strong>译文</strong>｜好消息是，迁移虽然难，但有一套相当成熟而且管用的打法：先排雷，再铺自助工具，最后收尾。</p>
+</blockquote>
+<blockquote>
+<p>Start by stopping the bleeding, which is ensuring that all newly written code uses the new approach.</p>
+<p><strong>译文</strong>｜先止血，确保所有新写的代码都直接走新办法。</p>
+</blockquote>
+<blockquote>
+<p>At this point you’re pretty close to complete, but have the long tail of weird or unstaffed. Your tool now is finish it yourself.</p>
+<p><strong>译文</strong>｜到了这一步你已经离完工很近了，剩下的都是古怪或没人手的长尾。这时你的工具就一个：自己动手收掉它。</p>
+</blockquote>
+<p><strong>原文出处</strong> <a href="https://lethain.com/migrations/">Will Larson · Migrations: the sole scalable fix to tech debt</a></p>
+<p>他还提醒，迁移做到八九成时别急着大肆庆功，主要的认可要留到旧系统彻底关停那天，否则很容易留下一堆半成品。</p>
+<h2 id="先止血再交出一张关停清单">先止血，再交出一张关停清单</h2>
+<p>Will Larson 讲的“止血”原指新代码一律走新架构。搬到报表平台这类业务迁移里，第一步同样是先让存量不再变大：约定从下周一起，所有新建报表一律走新平台，老系统只保留合规或紧急故障豁免，不再接常规新需求。同时把各部门剩余明细发给业务线负责人对齐优先级，因为某个组长期不动，多半是他们上级根本没把这件事排进当季重点。</p>
+<p>对于最后那 30 张没人手或口径特殊的表，继续催单没用，由项目组自己派人下场收掉，并在周会上贴出明确的关停检查表：</p>
+<table>
+<thead>
+<tr>
+<th>剩余事项</th>
+<th>谁负责</th>
+<th>什么算完成</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>财务 18 张特殊报表</td>
+<td>财务负责人、迁移工程师</td>
+<td>完成一次月结对账并确认差异可解释</td>
+</tr>
+<tr>
+<td>海外仓 12 张旧表</td>
+<td>项目组指定工程师</td>
+<td>迁入新平台，由经办人核对字段可用</td>
+</tr>
+<tr>
+<td>旧平台正式下线</td>
+<td>系统负责人</td>
+<td>核清剩余外部依赖、历史数据留存和异常恢复方案</td>
+</tr>
+</tbody>
+</table>
+<p>注意最后一行：表迁完不等于能直接拔电源，确认没有外部定时任务还在读老库、历史归档和回退路径都交代清楚，才算真正关停。</p>
+<p>拿你手里停在八九成的推广或整改项，把周报里的“提醒对方尽快完成”替换成上面那张表，写清止血规则和项目组接手后的完成日期。</p>
+<p>这套打法的前提是推进方有权限也有人手下场帮忙。如果面对的是外部客户拒绝升级旧版本，而且合同里没写强制退场日期，你不能单方面停服，就得和商务谈清旧版维护终止日与切换激励，再配合<a href="hill-chart.html">项目做了八成，你敢排交付日吗？</a>把未知阻塞摊开重排。</p>
+</div>
+</article>
+<a class="next" href="positioning-first.html"><span>下一篇 · 商务 · 先定参照</span>
+  <strong>讲产品之前，先问“如果没我们，客户现在拿什么凑合” <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer><a href="index.html">←&nbsp; 返回首页</a><a href="#top">回到页首&nbsp; ↑</a></footer>
+</body>
+</html>

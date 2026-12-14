@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用 Job Story 拆开处境、动机和方案，避免需求评审一上来就锁死界面做法">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>需求别写“作为某类用户”，先写他在哪一刻卡住了 · Double 手记</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top" class="article-page">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><a class="wordmark" href="index.html" aria-label="Double 手记 · 首页"><span lang="en">Double</span><b>手记</b></a><nav aria-label="栏目"><a href="index.html#reading-room" aria-current="true">双语读刊</a><a href="index.html#ai">AI 协作</a><a href="index.html#project">项目实战</a><a href="index.html#design">设计与影像</a></nav></header>
+<main id="main">
+<aside class="toc" aria-label="本文目录"><details><summary>本篇目录</summary><ol><li><a href="#画像解释不了为什么偏偏是现在">画像解释不了为什么偏偏是现在</a></li><li><a href="#改写前后的对照">改写前后的对照</a></li></ol></details><span>本篇目录</span><ol><li><a href="#画像解释不了为什么偏偏是现在">画像解释不了为什么偏偏是现在</a></li><li><a href="#改写前后的对照">改写前后的对照</a></li></ol></aside>
+<article>
+  <header>
+    <span class="label">PM · 需求动机</span>
+    <h1>需求别写“作为某类用户”，先写他在哪一刻卡住了</h1>
+  </header>
+  <div class="body"><p>周二评审会上，设备巡检工具的需求单只有一行：“作为车间班长，我希望在首页增加一个待办红点，方便及时处理异常。”（虚构案例）开发看了一眼说半天能做完。很多人会直接排进本周迭代，最多追问一句红点按什么规则亮。可只要先不急着画红点，问题往往会变个模样。</p>
+<h2 id="画像解释不了为什么偏偏是现在">画像解释不了为什么偏偏是现在</h2>
+<p>Alan Klement 在 Intercom 博客里拆过用户画像和传统用户故事的毛病。知道一个人的年龄、性别和周末习惯，解释不了他为什么买一根士力架；知道他只有三十秒买东西、又得顶半小时饿，才解释得了。传统用户故事同样容易把实现方式、动机和结果捆在一起，功能上线后没人用，团队分不清是界面画歪了，还是动机猜错了。</p>
+<blockquote>
+<p>Personas are imaginary customers defined by attributes that don’t acknowledge causality.</p>
+<p><strong>译文</strong>｜用户画像是根据一组特征虚构出来的客户，这些特征解释不了他为什么会这么做。</p>
+</blockquote>
+<p><strong>原文出处</strong> <a href="https://www.intercom.com/blog/using-job-stories-design-features-ui-ux">Alan Klement · Designing features using Job Stories</a></p>
+<p>他建议改用 Job Story，只盯三件事：具体处境、背后的焦虑和动机、想要的结果。原文讲汽车贷款表单的设计，买家在线填敏感财务信息时担心被泄露，真正要完成的任务是让买家放心交资料，页面上的销售照片、从业年限和提问按钮都是围绕这个焦虑定出来的。</p>
+<h2 id="改写前后的对照">改写前后的对照</h2>
+<p>把那条巡检需求拿去车间核对，先问清上一次漏看异常发生在什么时候（具体问法见<a href="customer-story.html">客户要看板，先问上一次</a>），再按“当 [具体处境] 时，我想 [完成什么或消除什么顾虑]，好让我 [得到什么结果]”重写。</p>
+<ul>
+<li>原需求：作为车间班长，我希望在首页增加一个待办红点，方便及时处理异常。</li>
+<li>改写后：当早班交接完、班长拿着平板走去二号产线时，我想在三十秒内确认上一班有没有未闭环的停机记录，好让我决定先派人修还是正常开机。</li>
+</ul>
+<p>检查改写后的句子，重点不是机械删光所有界面词，而是看它有没有提前锁死做法。原句一上来就定了“首页红点”；改写后，团队手头就有了两种可以试的办法：一种在交接班确认页顶部列出未处理停机单，另一种在开机确认前弹出单独提醒。找两位班长各试一次，看哪种能让他们在三十秒内判断下一步、又不漏掉异常，再定最终方案。</p>
+<p>下次评审前，从待办池里挑三条写着“作为某某角色，我想要某某功能”的单子照这样改写，发给没参会的开发看。他能顺着新句子想出至少两种不同做法，这条需求才算把动机和方案拆开了。</p>
+<p>这种写法适合方案未定的探索期需求。如果客户合同已经明确约定了字段和合规报表格式，或者眼下只是修一个清晰缺陷，直接写规格就行，拿 Job Story 重新发散只会拖慢交付。</p>
+</div>
+</article>
+<a class="next" href="saying-no.html"><span>下一篇 · PM · 战略说不</span>
+  <strong>拒绝需求时，别说“以后再看” <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer><a href="index.html">←&nbsp; 返回首页</a><a href="#top">回到页首&nbsp; ↑</a></footer>
+</body>
+</html>

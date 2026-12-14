@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用 Superhuman 的四题 PMF 问卷把用户分成三群，先按核心价值筛反馈，再分配产品改进精力">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>路线图一半留给长板，一半留给差点爱上你的人 · Double 手记</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top" class="article-page">
+<a href="#main" class="skip">跳到正文</a>
+<header class="masthead"><a class="wordmark" href="index.html" aria-label="Double 手记 · 首页"><span lang="en">Double</span><b>手记</b></a><nav aria-label="栏目"><a href="index.html#reading-room" aria-current="true">双语读刊</a><a href="index.html#ai">AI 协作</a><a href="index.html#project">项目实战</a><a href="index.html#design">设计与影像</a></nav></header>
+<main id="main">
+<aside class="toc" aria-label="本文目录"><details><summary>本篇目录</summary><ol><li><a href="#先分人群再决定听谁的">先分人群，再决定听谁的</a></li><li><a href="#四份问卷现场演练怎么筛">四份问卷，现场演练怎么筛</a></li></ol></details><span>本篇目录</span><ol><li><a href="#先分人群再决定听谁的">先分人群，再决定听谁的</a></li><li><a href="#四份问卷现场演练怎么筛">四份问卷，现场演练怎么筛</a></li></ol></aside>
+<article>
+  <header>
+    <span class="label">PM · PMF 迭代</span>
+    <h1>路线图一半留给长板，一半留给差点爱上你的人</h1>
+  </header>
+  <div class="body"><p>一套 B2B 审批工具上线半年，活跃用户有八十多人，工单却往三个方向扯：有人夸批量过审快，有人抱怨手机上用不了，还有人要求加上报销和考勤（虚构案例）。团队只有三个人，按工单数量投票，或者谁嗓门大就先做谁的，很容易把有限人力散掉。</p>
+<h2 id="先分人群再决定听谁的">先分人群，再决定听谁的</h2>
+<p>Superhuman 创始人 Rahul Vohra 在 2017 年也遇到过类似的问题。他用 Sean Ellis 的四题问卷去问最近两周至少使用过两次核心功能的用户：如果再也不能用这个产品，你会多失望（非常失望 / 有点失望 / 不失望）；哪类人最受益；核心好处是什么；怎么改进。业内常以“非常失望”占比达到 40% 作为产品市场匹配（PMF）的经验参照，Superhuman 初次测出来只有 22%。</p>
+<p>Vohra 先用“非常失望”这群人的画像收窄了目标客群，分数升到 33%；接着按“加固长板 + 扫除障碍”迭代了三个季度，分数涨到 58%。过程中最反直觉的一步，是礼貌地忽略“不失望”用户的反馈，因为照着他们的清单改只会拖偏方向。</p>
+<blockquote>
+<p>Politely disregard those who would not be disappointed without your product. They are so far from loving you that they are essentially a lost cause.</p>
+<p><strong>译文</strong>｜礼貌地忽略那些没有你的产品也不会失望的人。他们离真正喜欢你太远了，基本挽回不了。</p>
+</blockquote>
+<blockquote>
+<p>To increase your product-market fit score, spend half your time doubling down on what users already love and the other half on addressing what’s holding others back.</p>
+<p><strong>译文</strong>｜想把产品市场匹配度拉上去，就把一半时间花在加固用户已经喜欢的长板上，另一半时间用来扫除卡住其他人的障碍。</p>
+</blockquote>
+<p><strong>原文出处</strong> <a href="https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/">Rahul Vohra · How Superhuman Built an Engine to Find Product Market Fit</a></p>
+<h2 id="四份问卷现场演练怎么筛">四份问卷，现场演练怎么筛</h2>
+<p>问卷收回后，不要把所有改进建议混在一张表里数票数。用那套虚构审批工具收到的四份样本走一遍筛选：</p>
+<ul>
+<li>用户甲（非常失望）：第三题写“三秒批量过审”，第四题写“希望把异常单标红”。归入长板组，保留。</li>
+<li>用户乙（有点失望）：第三题写“审批比老系统快很多”，第四题写“出差时手机上批不了”。第三题认可同一个核心好处，归入可转化组，重点看第四题。</li>
+<li>用户丙（有点失望）：第三题写“界面清爽”，第四题写“想加员工考勤和排班”。第三题没对上核心好处，暂不围绕他改方向。</li>
+<li>用户丁（不失望）：第三题写“和原来差不多”，第四题写“缺报销模块”。直接忽略，不进路线图。</li>
+</ul>
+<p>筛完之后，在团队自主可支配的产品改进时间里，一半用来加固“批量过审 + 异常标红”这块长板，另一半拿去补“有点失望且看重审批速度”那批人共同卡住的手机端审批。合同一早约定的交付项、稳定性和合规修复先单独留出工时，不拿这个比例硬套。</p>
+<p>挑最近两周至少使用过两次核心功能的活跃用户发出这四道题，力争收齐四十份左右的有效回答再统计，而且同一位用户不要反复填表免得拉歪基线。如果你的业务是全国只有十几家客户的定制大单，样本量撑不起比例统计，不如沿用<a href="who-now.html">谁现在就要？</a>里逐个深挖痛点的办法。</p>
+</div>
+</article>
+<a class="next" href="good-pm.html"><span>下一篇 · PM · 产品担当</span>
+  <strong>把“要做成什么”写到纸上，别只靠口头催进度 <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer><a href="index.html">←&nbsp; 返回首页</a><a href="#top">回到页首&nbsp; ↑</a></footer>
+</body>
+</html>
